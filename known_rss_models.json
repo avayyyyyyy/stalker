@@ -1,10 +1,52 @@
 {
+  "~google/gemini-hydrogen-latest": {
+    "id": "~google/gemini-hydrogen-latest",
+    "title": "Google: Gemini Hydrogen Latest (~google/gemini-hydrogen-latest)",
+    "link": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+    "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+    "pubDate": "Mon, 30 Nov 2026 22:02:37 GMT"
+  },
+  "~google/gemini-carbon-latest": {
+    "id": "~google/gemini-carbon-latest",
+    "title": "Google: Gemini Carbon Latest (~google/gemini-carbon-latest)",
+    "link": "https://openrouter.ai/~google/gemini-carbon-latest",
+    "description": "This model always redirects to the latest model in the Gemini Carbon family.",
+    "pubDate": "Mon, 30 Nov 2026 22:02:36 GMT"
+  },
+  "~google/gemini-neon-latest": {
+    "id": "~google/gemini-neon-latest",
+    "title": "Google: Gemini Neon Latest (~google/gemini-neon-latest)",
+    "link": "https://openrouter.ai/~google/gemini-neon-latest",
+    "description": "This model always redirects to the latest model in the Gemini Neon family.",
+    "pubDate": "Mon, 30 Nov 2026 21:52:59 GMT"
+  },
+  "~moonshotai/kimi-pro-latest": {
+    "id": "~moonshotai/kimi-pro-latest",
+    "title": "MoonshotAI: Kimi Pro Latest (~moonshotai/kimi-pro-latest)",
+    "link": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+    "description": "This model always redirects to the latest model in the Kimi Pro family.",
+    "pubDate": "Mon, 30 Nov 2026 14:10:03 GMT"
+  },
+  "stepfun/step-5-20261130": {
+    "id": "stepfun/step-5-20261130",
+    "title": "StepFun: Step 5 (stepfun/step-5)",
+    "link": "https://openrouter.ai/stepfun/step-5",
+    "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+    "pubDate": "Mon, 30 Nov 2026 06:15:25 GMT"
+  },
   "inclusionai/lingsante-3.1-air-vl-20261126": {
     "id": "inclusionai/lingsante-3.1-air-vl-20261126",
     "title": "inclusionAI: LingSante 3.1 Air VL (inclusionai/lingsante-3.1-air-vl)",
     "link": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
     "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
     "pubDate": "Thu, 26 Nov 2026 15:01:24 GMT"
+  },
+  "inclusionai/ling-3.2-air-20261125": {
+    "id": "inclusionai/ling-3.2-air-20261125",
+    "title": "inclusionAI: Ling 3.2 Air (inclusionai/ling-3.2-air)",
+    "link": "https://openrouter.ai/inclusionai/ling-3.2-air",
+    "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+    "pubDate": "Wed, 25 Nov 2026 06:52:40 GMT"
   },
   "upstage/solar-pro-4-contributor-20261125": {
     "id": "upstage/solar-pro-4-contributor-20261125",
@@ -99,7 +141,7 @@
   },
   "inclusionai/ling-3.2-flash-20261113": {
     "id": "inclusionai/ling-3.2-flash-20261113",
-    "title": "inclusionAI: Ling 3.2 Flash (free) (inclusionai/ling-3.2-flash)",
+    "title": "inclusionAI: Ling 3.2 Flash (inclusionai/ling-3.2-flash)",
     "link": "https://openrouter.ai/inclusionai/ling-3.2-flash",
     "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
     "pubDate": "Fri, 13 Nov 2026 17:45:58 GMT"
@@ -131,13 +173,6 @@
     "link": "https://openrouter.ai/google/gemini-4-carbon",
     "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
     "pubDate": "Tue, 10 Nov 2026 16:07:51 GMT"
-  },
-  "nex-agi/nex-n2.6-20261110": {
-    "id": "nex-agi/nex-n2.6-20261110",
-    "title": "Nex AGI: Nex-N2.6 (nex-agi/nex-n2.6)",
-    "link": "https://openrouter.ai/nex-agi/nex-n2.6",
-    "description": "Nex-N2.6 is an agentic model from Nex AGI, built on <a href=\"https://huggingface.co/zai-org/GLM-5.3-Flash-BF16\">GLM-5.3-Flash</a> with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with...",
-    "pubDate": "Tue, 10 Nov 2026 03:46:19 GMT"
   },
   "thinkingmachines/inkling-2-small-20261107": {
     "id": "thinkingmachines/inkling-2-small-20261107",
@@ -299,20 +334,6 @@
     "link": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b",
     "description": "Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient...",
     "pubDate": "Fri, 16 Oct 2026 06:09:55 GMT"
-  },
-  "moondream/moondream3-preview-20261013": {
-    "id": "moondream/moondream3-preview-20261013",
-    "title": "Moondream: Moondream 3 Preview (moondream/moondream3-preview)",
-    "link": "https://openrouter.ai/moondream/moondream3-preview",
-    "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with...",
-    "pubDate": "Thu, 15 Oct 2026 22:13:05 GMT"
-  },
-  "moondream/moondream3.1-9b-a2b-20261013": {
-    "id": "moondream/moondream3.1-9b-a2b-20261013",
-    "title": "Moondream: Moondream 3.1 (moondream/moondream3.1-9b-a2b)",
-    "link": "https://openrouter.ai/moondream/moondream3.1-9b-a2b",
-    "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and...",
-    "pubDate": "Thu, 15 Oct 2026 22:12:53 GMT"
   },
   "meta/muse-spark-open-20261015": {
     "id": "meta/muse-spark-open-20261015",
@@ -664,20 +685,6 @@
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "pubDate": "Thu, 10 Sep 2026 06:21:25 GMT"
   },
-  "nex-agi/nex-n2.5-mini-20260908": {
-    "id": "nex-agi/nex-n2.5-mini-20260908",
-    "title": "Nex AGI: Nex-N2.5-Mini (nex-agi/nex-n2.5-mini)",
-    "link": "https://openrouter.ai/nex-agi/nex-n2.5-mini",
-    "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-    "pubDate": "Tue, 08 Sep 2026 17:54:21 GMT"
-  },
-  "nex-agi/nex-n2.5-pro-20260907": {
-    "id": "nex-agi/nex-n2.5-pro-20260907",
-    "title": "Nex AGI: Nex-N2.5-Pro (nex-agi/nex-n2.5-pro)",
-    "link": "https://openrouter.ai/nex-agi/nex-n2.5-pro",
-    "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-    "pubDate": "Tue, 08 Sep 2026 17:54:10 GMT"
-  },
   "openai/gpt-6-astra-20260903": {
     "id": "openai/gpt-6-astra-20260903",
     "title": "OpenAI: GPT-6 Astra (openai/gpt-6-astra)",
@@ -880,13 +887,6 @@
     "link": "https://openrouter.ai/meta/muse-glimmer-30b",
     "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
     "pubDate": "Sun, 09 Aug 2026 19:06:34 GMT"
-  },
-  "inclusionai/ling-3.0-tiny-20260806": {
-    "id": "inclusionai/ling-3.0-tiny-20260806",
-    "title": "inclusionAI: Ling 3.0 Tiny (inclusionai/ling-3.0-tiny)",
-    "link": "https://openrouter.ai/inclusionai/ling-3.0-tiny",
-    "description": "Ling 3.0 Tiny is a mixture-of-experts model from InclusionAI, with 1.3B active parameters out of 7.9B total. It is designed for responsive agents, instruction following, and multi-turn conversations, with switchable...",
-    "pubDate": "Thu, 06 Aug 2026 16:48:10 GMT"
   },
   "meta/muse-spark-1.2-20260805": {
     "id": "meta/muse-spark-1.2-20260805",
@@ -1093,7 +1093,7 @@
   },
   "z-ai/glm-5.2-20260616": {
     "id": "z-ai/glm-5.2-20260616",
-    "title": "Z.ai: GLM 5.2 (batch) (z-ai/glm-5.2)",
+    "title": "Z.ai: GLM 5.2 (z-ai/glm-5.2)",
     "link": "https://openrouter.ai/z-ai/glm-5.2",
     "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
     "pubDate": "Tue, 16 Jun 2026 17:45:30 GMT"
@@ -1125,13 +1125,6 @@
     "link": "https://openrouter.ai/anthropic/claude-fable-5",
     "description": "Claude Fable 5 is a Mythos-class model from Anthropic, built for autonomous knowledge work and coding. It supports text, image, and file inputs with text output, with reasoning support and...",
     "pubDate": "Tue, 09 Jun 2026 12:18:35 GMT"
-  },
-  "nvidia/nemotron-3.5-content-safety-20260604": {
-    "id": "nvidia/nemotron-3.5-content-safety-20260604",
-    "title": "NVIDIA: Nemotron 3.5 Content Safety (nvidia/nemotron-3.5-content-safety)",
-    "link": "https://openrouter.ai/nvidia/nemotron-3.5-content-safety",
-    "description": "NVIDIA Nemotron 3.5 Content Safety is a compact 4B-parameter multimodal guardrail model from NVIDIA, fine-tuned from Google Gemma-3-4B. It moderates both inputs to and responses from LLMs and VLMs, accepting...",
-    "pubDate": "Thu, 04 Jun 2026 14:04:24 GMT"
   },
   "nvidia/nemotron-3-ultra-550b-a55b-20260604": {
     "id": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
@@ -2071,13 +2064,6 @@
     "description": "GLM-4.5-Air is the lightweight variant of our latest flagship model family, also purpose-built for agent-centric applications. Like GLM-4.5, it adopts the Mixture-of-Experts (MoE) architecture but with a more compact parameter...",
     "pubDate": "Fri, 25 Jul 2025 19:20:58 GMT"
   },
-  "qwen/qwen3-235b-a22b-thinking-2507": {
-    "id": "qwen/qwen3-235b-a22b-thinking-2507",
-    "title": "Qwen: Qwen3 235B A22B Thinking 2507 (qwen/qwen3-235b-a22b-thinking-2507)",
-    "link": "https://openrouter.ai/qwen/qwen3-235b-a22b-thinking-2507",
-    "description": "Qwen3-235B-A22B-Thinking-2507 is a high-performance, open-weight Mixture-of-Experts (MoE) language model optimized for complex reasoning tasks. It activates 22B of its 235B parameters per forward pass and natively supports up to 262,144...",
-    "pubDate": "Fri, 25 Jul 2025 13:19:17 GMT"
-  },
   "qwen/qwen3-coder-480b-a35b-07-25": {
     "id": "qwen/qwen3-coder-480b-a35b-07-25",
     "title": "Qwen: Qwen3 Coder 480B A35B (qwen/qwen3-coder)",
@@ -2105,13 +2091,6 @@
     "link": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
     "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
     "pubDate": "Mon, 21 Jul 2025 17:39:15 GMT"
-  },
-  "moonshotai/kimi-k2": {
-    "id": "moonshotai/kimi-k2",
-    "title": "MoonshotAI: Kimi K2 0711 (moonshotai/kimi-k2)",
-    "link": "https://openrouter.ai/moonshotai/kimi-k2",
-    "description": "Kimi K2 Instruct is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It is optimized for...",
-    "pubDate": "Fri, 11 Jul 2025 19:47:32 GMT"
   },
   "venice/uncensored": {
     "id": "venice/uncensored",
