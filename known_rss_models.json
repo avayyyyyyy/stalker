@@ -1,4 +1,25 @@
 {
+  "z-ai/glm-5.4-20261202": {
+    "id": "z-ai/glm-5.4-20261202",
+    "title": "Z.ai: GLM 5.4 (z-ai/glm-5.4)",
+    "link": "https://openrouter.ai/z-ai/glm-5.4",
+    "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+    "pubDate": "Wed, 02 Dec 2026 04:47:16 GMT"
+  },
+  "amazon/ergo-1.0-20261201": {
+    "id": "amazon/ergo-1.0-20261201",
+    "title": "Amazon Ergo (amazon/ergo-1.0)",
+    "link": "https://openrouter.ai/amazon/ergo-1.0",
+    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+    "pubDate": "Tue, 01 Dec 2026 17:50:13 GMT"
+  },
+  "scaledown/toolcall-20261201": {
+    "id": "scaledown/toolcall-20261201",
+    "title": "ScaleDown: Toolcall (free) (scaledown/toolcall)",
+    "link": "https://openrouter.ai/scaledown/toolcall",
+    "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+    "pubDate": "Tue, 01 Dec 2026 14:04:25 GMT"
+  },
   "~google/gemini-hydrogen-latest": {
     "id": "~google/gemini-hydrogen-latest",
     "title": "Google: Gemini Hydrogen Latest (~google/gemini-hydrogen-latest)",
@@ -57,7 +78,7 @@
   },
   "upstage/solar-mini-4-5-20261125": {
     "id": "upstage/solar-mini-4-5-20261125",
-    "title": "Upstage: Solar Mini 4.5 (Preview) (upstage/solar-mini-4-5)",
+    "title": "Upstage: Solar Mini 4.5 (upstage/solar-mini-4-5)",
     "link": "https://openrouter.ai/upstage/solar-mini-4-5",
     "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
     "pubDate": "Tue, 24 Nov 2026 23:18:24 GMT"
@@ -138,13 +159,6 @@
     "link": "https://openrouter.ai/qwen/qwen4-max",
     "description": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default....",
     "pubDate": "Mon, 16 Nov 2026 02:18:46 GMT"
-  },
-  "inclusionai/ling-3.2-flash-20261113": {
-    "id": "inclusionai/ling-3.2-flash-20261113",
-    "title": "inclusionAI: Ling 3.2 Flash (inclusionai/ling-3.2-flash)",
-    "link": "https://openrouter.ai/inclusionai/ling-3.2-flash",
-    "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-    "pubDate": "Fri, 13 Nov 2026 17:45:58 GMT"
   },
   "google/gemini-4-hydrogen-20261112": {
     "id": "google/gemini-4-hydrogen-20261112",
@@ -309,7 +323,7 @@
   },
   "deepseek/deepseek-v4.1-flash-20261017": {
     "id": "deepseek/deepseek-v4.1-flash-20261017",
-    "title": "DeepSeek: DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017)",
+    "title": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch) (deepseek/deepseek-v4.1-flash-1017)",
     "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
     "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
     "pubDate": "Sat, 17 Oct 2026 08:27:04 GMT"
@@ -1847,13 +1861,6 @@
     "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
     "pubDate": "Wed, 29 Oct 2025 15:47:16 GMT"
   },
-  "openai/gpt-5-image-mini": {
-    "id": "openai/gpt-5-image-mini",
-    "title": "OpenAI: GPT-5 Image Mini (openai/gpt-5-image-mini)",
-    "link": "https://openrouter.ai/openai/gpt-5-image-mini",
-    "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by <a href=\"https://openrouter.ai/openai/gpt-5-mini\">GPT-5 Mini</a>, with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text...",
-    "pubDate": "Thu, 16 Oct 2025 14:23:03 GMT"
-  },
   "anthropic/claude-4.5-haiku-20251001": {
     "id": "anthropic/claude-4.5-haiku-20251001",
     "title": "Anthropic: Claude Haiku 4.5 (anthropic/claude-haiku-4.5)",
@@ -2127,20 +2134,6 @@
     "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
     "pubDate": "Fri, 20 Jun 2025 18:10:16 GMT"
   },
-  "google/gemini-2.5-flash": {
-    "id": "google/gemini-2.5-flash",
-    "title": "Google: Gemini 2.5 Flash (google/gemini-2.5-flash)",
-    "link": "https://openrouter.ai/google/gemini-2.5-flash",
-    "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater...",
-    "pubDate": "Tue, 17 Jun 2025 15:01:28 GMT"
-  },
-  "google/gemini-2.5-pro": {
-    "id": "google/gemini-2.5-pro",
-    "title": "Google: Gemini 2.5 Pro (google/gemini-2.5-pro)",
-    "link": "https://openrouter.ai/google/gemini-2.5-pro",
-    "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-    "pubDate": "Tue, 17 Jun 2025 14:12:24 GMT"
-  },
   "openai/o3-pro-2025-06-10": {
     "id": "openai/o3-pro-2025-06-10",
     "title": "OpenAI: o3 Pro (openai/o3-pro)",
@@ -2196,13 +2189,6 @@
     "link": "https://openrouter.ai/openai/o3",
     "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
     "pubDate": "Wed, 16 Apr 2025 17:10:57 GMT"
-  },
-  "openai/o4-mini-2025-04-16": {
-    "id": "openai/o4-mini-2025-04-16",
-    "title": "OpenAI: o4 Mini (batch) (openai/o4-mini)",
-    "link": "https://openrouter.ai/openai/o4-mini",
-    "description": "OpenAI o4-mini is a compact reasoning model in the o-series, optimized for fast, cost-efficient performance while retaining strong multimodal and agentic capabilities. It supports tool use and demonstrates competitive reasoning...",
-    "pubDate": "Wed, 16 Apr 2025 16:29:02 GMT"
   },
   "openai/gpt-4.1-2025-04-14": {
     "id": "openai/gpt-4.1-2025-04-14",
@@ -2344,13 +2330,6 @@
     "description": "Qwen-Plus, based on the Qwen2.5 foundation model, is a 131K context model with a balanced performance, speed, and cost combination.",
     "pubDate": "Sat, 01 Feb 2025 11:37:20 GMT"
   },
-  "openai/o3-mini-2025-01-31": {
-    "id": "openai/o3-mini-2025-01-31",
-    "title": "OpenAI: o3 Mini (batch) (openai/o3-mini)",
-    "link": "https://openrouter.ai/openai/o3-mini",
-    "description": "OpenAI o3-mini is a cost-efficient language model optimized for STEM reasoning tasks, particularly excelling in science, mathematics, and coding. This model supports the `reasoning_effort` parameter, which can be set to...",
-    "pubDate": "Fri, 31 Jan 2025 19:28:41 GMT"
-  },
   "mistralai/mistral-small-24b-instruct-2501": {
     "id": "mistralai/mistral-small-24b-instruct-2501",
     "title": "Mistral: Mistral Small 3 (mistralai/mistral-small-24b-instruct-2501)",
@@ -2463,13 +2442,6 @@
     "description": "Qwen2.5 72B is the latest series of Qwen large language models. Qwen2.5 brings the following improvements upon Qwen2: - Significantly more knowledge and has greatly improved capabilities in coding and...",
     "pubDate": "Thu, 19 Sep 2024 00:00:00 GMT"
   },
-  "cohere/command-r-plus-08-2024": {
-    "id": "cohere/command-r-plus-08-2024",
-    "title": "Cohere: Command R+ (08-2024) (cohere/command-r-plus-08-2024)",
-    "link": "https://openrouter.ai/cohere/command-r-plus-08-2024",
-    "description": "command-r-plus-08-2024 is an update of the <a href=\"/models/cohere/command-r-plus\">Command R+</a> with roughly 50% higher throughput and 25% lower latencies as compared to the previous Command R+ version, while keeping the hardware footprint...",
-    "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
-  },
   "cohere/command-r-08-2024": {
     "id": "cohere/command-r-08-2024",
     "title": "Cohere: Command R (08-2024) (cohere/command-r-08-2024)",
@@ -2477,12 +2449,12 @@
     "description": "command-r-08-2024 is an update of the <a href=\"/models/cohere/command-r\">Command R</a> with improved performance for multilingual retrieval-augmented generation (RAG) and tool use. More broadly, it is better at math, code and reasoning and...",
     "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
   },
-  "sao10k/l3.1-euryale-70b": {
-    "id": "sao10k/l3.1-euryale-70b",
-    "title": "Sao10K: Llama 3.1 Euryale 70B v2.2 (sao10k/l3.1-euryale-70b)",
-    "link": "https://openrouter.ai/sao10k/l3.1-euryale-70b",
-    "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from <a href=\"https://ko-fi.com/sao10k\">Sao10k</a>. It is the successor of <a href=\"/models/sao10k/l3-euryale-70b\">Euryale L3 70B v2.1</a>.",
-    "pubDate": "Wed, 28 Aug 2024 00:00:00 GMT"
+  "cohere/command-r-plus-08-2024": {
+    "id": "cohere/command-r-plus-08-2024",
+    "title": "Cohere: Command R+ (08-2024) (cohere/command-r-plus-08-2024)",
+    "link": "https://openrouter.ai/cohere/command-r-plus-08-2024",
+    "description": "command-r-plus-08-2024 is an update of the <a href=\"/models/cohere/command-r-plus\">Command R+</a> with roughly 50% higher throughput and 25% lower latencies as compared to the previous Command R+ version, while keeping the hardware footprint...",
+    "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
   },
   "sao10k/l3-lunaris-8b": {
     "id": "sao10k/l3-lunaris-8b",
@@ -2498,18 +2470,18 @@
     "description": "The 2024-08-06 version of GPT-4o offers improved performance in structured outputs, with the ability to supply a JSON schema in the respone_format. Read more <a href=\"https://openai.com/index/introducing-structured-outputs-in-the-api/\">here</a>. GPT-4o (\"o\" for \"omni\") is...",
     "pubDate": "Tue, 06 Aug 2024 00:00:00 GMT"
   },
-  "meta-llama/llama-3.1-70b-instruct": {
-    "id": "meta-llama/llama-3.1-70b-instruct",
-    "title": "Meta: Llama 3.1 70B Instruct (meta-llama/llama-3.1-70b-instruct)",
-    "link": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct",
-    "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 70B instruct-tuned version is optimized for high quality dialogue usecases. It has demonstrated strong...",
-    "pubDate": "Tue, 23 Jul 2024 00:00:00 GMT"
-  },
   "meta-llama/llama-3.1-8b-instruct": {
     "id": "meta-llama/llama-3.1-8b-instruct",
     "title": "Meta: Llama 3.1 8B Instruct (meta-llama/llama-3.1-8b-instruct)",
     "link": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
     "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
+    "pubDate": "Tue, 23 Jul 2024 00:00:00 GMT"
+  },
+  "meta-llama/llama-3.1-70b-instruct": {
+    "id": "meta-llama/llama-3.1-70b-instruct",
+    "title": "Meta: Llama 3.1 70B Instruct (meta-llama/llama-3.1-70b-instruct)",
+    "link": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct",
+    "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 70B instruct-tuned version is optimized for high quality dialogue usecases. It has demonstrated strong...",
     "pubDate": "Tue, 23 Jul 2024 00:00:00 GMT"
   },
   "mistralai/mistral-nemo": {
@@ -2519,17 +2491,17 @@
     "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
     "pubDate": "Fri, 19 Jul 2024 00:00:00 GMT"
   },
-  "openai/gpt-4o-mini-2024-07-18": {
-    "id": "openai/gpt-4o-mini-2024-07-18",
-    "title": "OpenAI: GPT-4o-mini (2024-07-18) (openai/gpt-4o-mini-2024-07-18)",
-    "link": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
-    "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
-    "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
-  },
   "openai/gpt-4o-mini": {
     "id": "openai/gpt-4o-mini",
     "title": "OpenAI: GPT-4o-mini (openai/gpt-4o-mini)",
     "link": "https://openrouter.ai/openai/gpt-4o-mini",
+    "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
+    "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
+  },
+  "openai/gpt-4o-mini-2024-07-18": {
+    "id": "openai/gpt-4o-mini-2024-07-18",
+    "title": "OpenAI: GPT-4o-mini (2024-07-18) (openai/gpt-4o-mini-2024-07-18)",
+    "link": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
     "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
     "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
   },
@@ -2560,13 +2532,6 @@
     "link": "https://openrouter.ai/mistralai/mixtral-8x22b-instruct",
     "description": "Mistral's official instruct fine-tuned version of <a href=\"/models/mistralai/mixtral-8x22b\">Mixtral 8x22B</a>. It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
     "pubDate": "Wed, 17 Apr 2024 00:00:00 GMT"
-  },
-  "openai/gpt-4-turbo": {
-    "id": "openai/gpt-4-turbo",
-    "title": "OpenAI: GPT-4 Turbo (batch) (openai/gpt-4-turbo)",
-    "link": "https://openrouter.ai/openai/gpt-4-turbo",
-    "description": "The latest GPT-4 Turbo model with vision capabilities. Vision requests can now use JSON mode and function calling.\n\nTraining data: up to December 2023.",
-    "pubDate": "Tue, 09 Apr 2024 00:00:00 GMT"
   },
   "mistralai/mistral-large": {
     "id": "mistralai/mistral-large",

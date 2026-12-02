@@ -6,10 +6,122 @@
     "description": "",
     "pubDate": ""
   },
+  "sitemaps/zh-CN/static.xml": {
+    "id": "sitemaps/zh-CN/static.xml",
+    "title": "sitemaps/zh-CN/static.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/static.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/static.xml": {
+    "id": "sitemaps/zh-TW/static.xml",
+    "title": "sitemaps/zh-TW/static.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/static.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/static.xml": {
+    "id": "sitemaps/es/static.xml",
+    "title": "sitemaps/es/static.xml",
+    "link": "https://openrouter.ai/sitemaps/es/static.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/static.xml": {
+    "id": "sitemaps/pt-BR/static.xml",
+    "title": "sitemaps/pt-BR/static.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/static.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/static.xml": {
+    "id": "sitemaps/de/static.xml",
+    "title": "sitemaps/de/static.xml",
+    "link": "https://openrouter.ai/sitemaps/de/static.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/static.xml": {
+    "id": "sitemaps/fr/static.xml",
+    "title": "sitemaps/fr/static.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/static.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/static.xml": {
+    "id": "sitemaps/ja/static.xml",
+    "title": "sitemaps/ja/static.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/static.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/static.xml": {
+    "id": "sitemaps/ko/static.xml",
+    "title": "sitemaps/ko/static.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/static.xml",
+    "description": "",
+    "pubDate": ""
+  },
   "sitemaps/models.xml": {
     "id": "sitemaps/models.xml",
     "title": "sitemaps/models.xml",
     "link": "https://openrouter.ai/sitemaps/models.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-CN/models.xml": {
+    "id": "sitemaps/zh-CN/models.xml",
+    "title": "sitemaps/zh-CN/models.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/models.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/models.xml": {
+    "id": "sitemaps/zh-TW/models.xml",
+    "title": "sitemaps/zh-TW/models.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/models.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/models.xml": {
+    "id": "sitemaps/es/models.xml",
+    "title": "sitemaps/es/models.xml",
+    "link": "https://openrouter.ai/sitemaps/es/models.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/models.xml": {
+    "id": "sitemaps/pt-BR/models.xml",
+    "title": "sitemaps/pt-BR/models.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/models.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/models.xml": {
+    "id": "sitemaps/de/models.xml",
+    "title": "sitemaps/de/models.xml",
+    "link": "https://openrouter.ai/sitemaps/de/models.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/models.xml": {
+    "id": "sitemaps/fr/models.xml",
+    "title": "sitemaps/fr/models.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/models.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/models.xml": {
+    "id": "sitemaps/ja/models.xml",
+    "title": "sitemaps/ja/models.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/models.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/models.xml": {
+    "id": "sitemaps/ko/models.xml",
+    "title": "sitemaps/ko/models.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/models.xml",
     "description": "",
     "pubDate": ""
   },
@@ -20,10 +132,122 @@
     "description": "",
     "pubDate": ""
   },
+  "sitemaps/zh-CN/authors.xml": {
+    "id": "sitemaps/zh-CN/authors.xml",
+    "title": "sitemaps/zh-CN/authors.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/authors.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/authors.xml": {
+    "id": "sitemaps/zh-TW/authors.xml",
+    "title": "sitemaps/zh-TW/authors.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/authors.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/authors.xml": {
+    "id": "sitemaps/es/authors.xml",
+    "title": "sitemaps/es/authors.xml",
+    "link": "https://openrouter.ai/sitemaps/es/authors.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/authors.xml": {
+    "id": "sitemaps/pt-BR/authors.xml",
+    "title": "sitemaps/pt-BR/authors.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/authors.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/authors.xml": {
+    "id": "sitemaps/de/authors.xml",
+    "title": "sitemaps/de/authors.xml",
+    "link": "https://openrouter.ai/sitemaps/de/authors.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/authors.xml": {
+    "id": "sitemaps/fr/authors.xml",
+    "title": "sitemaps/fr/authors.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/authors.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/authors.xml": {
+    "id": "sitemaps/ja/authors.xml",
+    "title": "sitemaps/ja/authors.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/authors.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/authors.xml": {
+    "id": "sitemaps/ko/authors.xml",
+    "title": "sitemaps/ko/authors.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/authors.xml",
+    "description": "",
+    "pubDate": ""
+  },
   "sitemaps/providers.xml": {
     "id": "sitemaps/providers.xml",
     "title": "sitemaps/providers.xml",
     "link": "https://openrouter.ai/sitemaps/providers.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-CN/providers.xml": {
+    "id": "sitemaps/zh-CN/providers.xml",
+    "title": "sitemaps/zh-CN/providers.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/providers.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/providers.xml": {
+    "id": "sitemaps/zh-TW/providers.xml",
+    "title": "sitemaps/zh-TW/providers.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/providers.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/providers.xml": {
+    "id": "sitemaps/es/providers.xml",
+    "title": "sitemaps/es/providers.xml",
+    "link": "https://openrouter.ai/sitemaps/es/providers.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/providers.xml": {
+    "id": "sitemaps/pt-BR/providers.xml",
+    "title": "sitemaps/pt-BR/providers.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/providers.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/providers.xml": {
+    "id": "sitemaps/de/providers.xml",
+    "title": "sitemaps/de/providers.xml",
+    "link": "https://openrouter.ai/sitemaps/de/providers.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/providers.xml": {
+    "id": "sitemaps/fr/providers.xml",
+    "title": "sitemaps/fr/providers.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/providers.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/providers.xml": {
+    "id": "sitemaps/ja/providers.xml",
+    "title": "sitemaps/ja/providers.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/providers.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/providers.xml": {
+    "id": "sitemaps/ko/providers.xml",
+    "title": "sitemaps/ko/providers.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/providers.xml",
     "description": "",
     "pubDate": ""
   },
@@ -34,6 +258,62 @@
     "description": "",
     "pubDate": ""
   },
+  "sitemaps/zh-CN/collections.xml": {
+    "id": "sitemaps/zh-CN/collections.xml",
+    "title": "sitemaps/zh-CN/collections.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/collections.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/collections.xml": {
+    "id": "sitemaps/zh-TW/collections.xml",
+    "title": "sitemaps/zh-TW/collections.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/collections.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/collections.xml": {
+    "id": "sitemaps/es/collections.xml",
+    "title": "sitemaps/es/collections.xml",
+    "link": "https://openrouter.ai/sitemaps/es/collections.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/collections.xml": {
+    "id": "sitemaps/pt-BR/collections.xml",
+    "title": "sitemaps/pt-BR/collections.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/collections.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/collections.xml": {
+    "id": "sitemaps/de/collections.xml",
+    "title": "sitemaps/de/collections.xml",
+    "link": "https://openrouter.ai/sitemaps/de/collections.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/collections.xml": {
+    "id": "sitemaps/fr/collections.xml",
+    "title": "sitemaps/fr/collections.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/collections.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/collections.xml": {
+    "id": "sitemaps/ja/collections.xml",
+    "title": "sitemaps/ja/collections.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/collections.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/collections.xml": {
+    "id": "sitemaps/ko/collections.xml",
+    "title": "sitemaps/ko/collections.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/collections.xml",
+    "description": "",
+    "pubDate": ""
+  },
   "sitemaps/rankings.xml": {
     "id": "sitemaps/rankings.xml",
     "title": "sitemaps/rankings.xml",
@@ -41,10 +321,122 @@
     "description": "",
     "pubDate": ""
   },
+  "sitemaps/zh-CN/rankings.xml": {
+    "id": "sitemaps/zh-CN/rankings.xml",
+    "title": "sitemaps/zh-CN/rankings.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/rankings.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/rankings.xml": {
+    "id": "sitemaps/zh-TW/rankings.xml",
+    "title": "sitemaps/zh-TW/rankings.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/rankings.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/rankings.xml": {
+    "id": "sitemaps/es/rankings.xml",
+    "title": "sitemaps/es/rankings.xml",
+    "link": "https://openrouter.ai/sitemaps/es/rankings.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/rankings.xml": {
+    "id": "sitemaps/pt-BR/rankings.xml",
+    "title": "sitemaps/pt-BR/rankings.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/rankings.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/rankings.xml": {
+    "id": "sitemaps/de/rankings.xml",
+    "title": "sitemaps/de/rankings.xml",
+    "link": "https://openrouter.ai/sitemaps/de/rankings.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/rankings.xml": {
+    "id": "sitemaps/fr/rankings.xml",
+    "title": "sitemaps/fr/rankings.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/rankings.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/rankings.xml": {
+    "id": "sitemaps/ja/rankings.xml",
+    "title": "sitemaps/ja/rankings.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/rankings.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/rankings.xml": {
+    "id": "sitemaps/ko/rankings.xml",
+    "title": "sitemaps/ko/rankings.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/rankings.xml",
+    "description": "",
+    "pubDate": ""
+  },
   "sitemaps/compare.xml": {
     "id": "sitemaps/compare.xml",
     "title": "sitemaps/compare.xml",
     "link": "https://openrouter.ai/sitemaps/compare.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-CN/compare.xml": {
+    "id": "sitemaps/zh-CN/compare.xml",
+    "title": "sitemaps/zh-CN/compare.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/compare.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/compare.xml": {
+    "id": "sitemaps/zh-TW/compare.xml",
+    "title": "sitemaps/zh-TW/compare.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/compare.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/compare.xml": {
+    "id": "sitemaps/es/compare.xml",
+    "title": "sitemaps/es/compare.xml",
+    "link": "https://openrouter.ai/sitemaps/es/compare.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/compare.xml": {
+    "id": "sitemaps/pt-BR/compare.xml",
+    "title": "sitemaps/pt-BR/compare.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/compare.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/compare.xml": {
+    "id": "sitemaps/de/compare.xml",
+    "title": "sitemaps/de/compare.xml",
+    "link": "https://openrouter.ai/sitemaps/de/compare.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/compare.xml": {
+    "id": "sitemaps/fr/compare.xml",
+    "title": "sitemaps/fr/compare.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/compare.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/compare.xml": {
+    "id": "sitemaps/ja/compare.xml",
+    "title": "sitemaps/ja/compare.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/compare.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/compare.xml": {
+    "id": "sitemaps/ko/compare.xml",
+    "title": "sitemaps/ko/compare.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/compare.xml",
     "description": "",
     "pubDate": ""
   },
@@ -69,10 +461,122 @@
     "description": "",
     "pubDate": ""
   },
+  "sitemaps/zh-CN/apps.xml": {
+    "id": "sitemaps/zh-CN/apps.xml",
+    "title": "sitemaps/zh-CN/apps.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/apps.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/apps.xml": {
+    "id": "sitemaps/zh-TW/apps.xml",
+    "title": "sitemaps/zh-TW/apps.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/apps.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/apps.xml": {
+    "id": "sitemaps/es/apps.xml",
+    "title": "sitemaps/es/apps.xml",
+    "link": "https://openrouter.ai/sitemaps/es/apps.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/apps.xml": {
+    "id": "sitemaps/pt-BR/apps.xml",
+    "title": "sitemaps/pt-BR/apps.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/apps.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/apps.xml": {
+    "id": "sitemaps/de/apps.xml",
+    "title": "sitemaps/de/apps.xml",
+    "link": "https://openrouter.ai/sitemaps/de/apps.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/apps.xml": {
+    "id": "sitemaps/fr/apps.xml",
+    "title": "sitemaps/fr/apps.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/apps.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/apps.xml": {
+    "id": "sitemaps/ja/apps.xml",
+    "title": "sitemaps/ja/apps.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/apps.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/apps.xml": {
+    "id": "sitemaps/ko/apps.xml",
+    "title": "sitemaps/ko/apps.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/apps.xml",
+    "description": "",
+    "pubDate": ""
+  },
   "sitemaps/ecosystem.xml": {
     "id": "sitemaps/ecosystem.xml",
     "title": "sitemaps/ecosystem.xml",
     "link": "https://openrouter.ai/sitemaps/ecosystem.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-CN/ecosystem.xml": {
+    "id": "sitemaps/zh-CN/ecosystem.xml",
+    "title": "sitemaps/zh-CN/ecosystem.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-CN/ecosystem.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/zh-TW/ecosystem.xml": {
+    "id": "sitemaps/zh-TW/ecosystem.xml",
+    "title": "sitemaps/zh-TW/ecosystem.xml",
+    "link": "https://openrouter.ai/sitemaps/zh-TW/ecosystem.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/es/ecosystem.xml": {
+    "id": "sitemaps/es/ecosystem.xml",
+    "title": "sitemaps/es/ecosystem.xml",
+    "link": "https://openrouter.ai/sitemaps/es/ecosystem.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/pt-BR/ecosystem.xml": {
+    "id": "sitemaps/pt-BR/ecosystem.xml",
+    "title": "sitemaps/pt-BR/ecosystem.xml",
+    "link": "https://openrouter.ai/sitemaps/pt-BR/ecosystem.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/de/ecosystem.xml": {
+    "id": "sitemaps/de/ecosystem.xml",
+    "title": "sitemaps/de/ecosystem.xml",
+    "link": "https://openrouter.ai/sitemaps/de/ecosystem.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/fr/ecosystem.xml": {
+    "id": "sitemaps/fr/ecosystem.xml",
+    "title": "sitemaps/fr/ecosystem.xml",
+    "link": "https://openrouter.ai/sitemaps/fr/ecosystem.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ja/ecosystem.xml": {
+    "id": "sitemaps/ja/ecosystem.xml",
+    "title": "sitemaps/ja/ecosystem.xml",
+    "link": "https://openrouter.ai/sitemaps/ja/ecosystem.xml",
+    "description": "",
+    "pubDate": ""
+  },
+  "sitemaps/ko/ecosystem.xml": {
+    "id": "sitemaps/ko/ecosystem.xml",
+    "title": "sitemaps/ko/ecosystem.xml",
+    "link": "https://openrouter.ai/sitemaps/ko/ecosystem.xml",
     "description": "",
     "pubDate": ""
   }
