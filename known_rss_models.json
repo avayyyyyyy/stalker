@@ -1,4 +1,18 @@
 {
+  "~recursive/flint-latest": {
+    "id": "~recursive/flint-latest",
+    "title": "Recursive: Flint Latest (free) (~recursive/flint-latest)",
+    "link": "https://openrouter.ai/~recursive/flint-latest",
+    "description": "This model always redirects to the latest model in the Flint family.",
+    "pubDate": "Wed, 02 Dec 2026 23:07:27 GMT"
+  },
+  "recursive/flint-v1.1-20261202": {
+    "id": "recursive/flint-v1.1-20261202",
+    "title": "Recursive: Flint 1.1 (free) (recursive/flint-v1.1)",
+    "link": "https://openrouter.ai/recursive/flint-v1.1",
+    "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+    "pubDate": "Wed, 02 Dec 2026 21:54:25 GMT"
+  },
   "z-ai/glm-5.4-20261202": {
     "id": "z-ai/glm-5.4-20261202",
     "title": "Z.ai: GLM 5.4 (z-ai/glm-5.4)",
@@ -80,7 +94,7 @@
     "id": "upstage/solar-mini-4-5-20261125",
     "title": "Upstage: Solar Mini 4.5 (upstage/solar-mini-4-5)",
     "link": "https://openrouter.ai/upstage/solar-mini-4-5",
-    "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
+    "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
     "pubDate": "Tue, 24 Nov 2026 23:18:24 GMT"
   },
   "xiaomi/mimo-v2.6-flash-mopd-20260927": {
@@ -307,13 +321,6 @@
     "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
     "pubDate": "Fri, 23 Oct 2026 17:56:28 GMT"
   },
-  "recursive/flint-v1.0-20261021": {
-    "id": "recursive/flint-v1.0-20261021",
-    "title": "Recursive: Flint (free) (recursive/flint-v1.0)",
-    "link": "https://openrouter.ai/recursive/flint-v1.0",
-    "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
-    "pubDate": "Wed, 21 Oct 2026 22:46:05 GMT"
-  },
   "minimax/minimax-m3.1-flash-20261019": {
     "id": "minimax/minimax-m3.1-flash-20261019",
     "title": "MiniMax: MiniMax M3.1 Flash (minimax/minimax-m3.1-flash)",
@@ -323,7 +330,7 @@
   },
   "deepseek/deepseek-v4.1-flash-20261017": {
     "id": "deepseek/deepseek-v4.1-flash-20261017",
-    "title": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch) (deepseek/deepseek-v4.1-flash-1017)",
+    "title": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE) (deepseek/deepseek-v4.1-flash-1017)",
     "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
     "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
     "pubDate": "Sat, 17 Oct 2026 08:27:04 GMT"
@@ -404,13 +411,6 @@
     "link": "https://openrouter.ai/meta/muse-wonder",
     "description": "Muse Wonder is a frontier reasoning model from Meta, designed for complex personal and professional agentic tasks. It accepts text, images, video, audio, and PDF documents and returns text, with...",
     "pubDate": "Mon, 12 Oct 2026 12:25:45 GMT"
-  },
-  "stepfun/step-5-preview-20261008": {
-    "id": "stepfun/step-5-preview-20261008",
-    "title": "StepFun: Step 5 Preview (stepfun/step-5-preview)",
-    "link": "https://openrouter.ai/stepfun/step-5-preview",
-    "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
-    "pubDate": "Thu, 08 Oct 2026 12:34:09 GMT"
   },
   "anthropic/claude-haiku-5.5-20261007": {
     "id": "anthropic/claude-haiku-5.5-20261007",
@@ -509,13 +509,6 @@
     "link": "https://openrouter.ai/aion-labs/aion-3.5",
     "description": "Aion 3.5 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It uses a collaborative generation process in which multiple specialized models each...",
     "pubDate": "Wed, 23 Sep 2026 13:42:41 GMT"
-  },
-  "upstage/solar-mini4-20260922": {
-    "id": "upstage/solar-mini4-20260922",
-    "title": "Upstage: Solar Mini 4 (upstage/solar-mini4)",
-    "link": "https://openrouter.ai/upstage/solar-mini4",
-    "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
-    "pubDate": "Wed, 23 Sep 2026 10:45:58 GMT"
   },
   "cohere/command-a-plus-05-2026": {
     "id": "cohere/command-a-plus-05-2026",
@@ -624,7 +617,7 @@
   },
   "~deepseek/deepseek-flash-latest": {
     "id": "~deepseek/deepseek-flash-latest",
-    "title": "DeepSeek: DeepSeek Flash Latest (~deepseek/deepseek-flash-latest)",
+    "title": "DeepSeek: DeepSeek Flash Latest (TEE) (~deepseek/deepseek-flash-latest)",
     "link": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "pubDate": "Mon, 14 Sep 2026 15:19:10 GMT"
@@ -764,7 +757,7 @@
   },
   "~z-ai/glm-flash-latest": {
     "id": "~z-ai/glm-flash-latest",
-    "title": "Z.ai: GLM Flash Latest (~z-ai/glm-flash-latest)",
+    "title": "Z.ai: GLM Flash Latest (TEE) (~z-ai/glm-flash-latest)",
     "link": "https://openrouter.ai/~z-ai/glm-flash-latest",
     "description": "This model always redirects to the latest model in the GLM Flash family.",
     "pubDate": "Thu, 27 Aug 2026 08:00:33 GMT"
@@ -778,7 +771,7 @@
   },
   "z-ai/glm-5.3-flash-20260826": {
     "id": "z-ai/glm-5.3-flash-20260826",
-    "title": "Z.ai: GLM 5.3 Flash (z-ai/glm-5.3-flash)",
+    "title": "Z.ai: GLM 5.3 Flash (TEE) (z-ai/glm-5.3-flash)",
     "link": "https://openrouter.ai/z-ai/glm-5.3-flash",
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "pubDate": "Wed, 26 Aug 2026 13:59:01 GMT"
@@ -1966,13 +1959,6 @@
     "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
     "pubDate": "Thu, 11 Sep 2025 17:36:53 GMT"
   },
-  "moonshotai/kimi-k2-0905": {
-    "id": "moonshotai/kimi-k2-0905",
-    "title": "MoonshotAI: Kimi K2 0905 (moonshotai/kimi-k2-0905)",
-    "link": "https://openrouter.ai/moonshotai/kimi-k2-0905",
-    "description": "Kimi K2 0905 is the September update of <a href=\"moonshotai/kimi-k2\">Kimi K2 0711</a>. It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32...",
-    "pubDate": "Thu, 04 Sep 2025 21:25:47 GMT"
-  },
   "nousresearch/hermes-4-405b": {
     "id": "nousresearch/hermes-4-405b",
     "title": "Nous: Hermes 4 405B (nousresearch/hermes-4-405b)",
@@ -2442,18 +2428,18 @@
     "description": "Qwen2.5 72B is the latest series of Qwen large language models. Qwen2.5 brings the following improvements upon Qwen2: - Significantly more knowledge and has greatly improved capabilities in coding and...",
     "pubDate": "Thu, 19 Sep 2024 00:00:00 GMT"
   },
-  "cohere/command-r-08-2024": {
-    "id": "cohere/command-r-08-2024",
-    "title": "Cohere: Command R (08-2024) (cohere/command-r-08-2024)",
-    "link": "https://openrouter.ai/cohere/command-r-08-2024",
-    "description": "command-r-08-2024 is an update of the <a href=\"/models/cohere/command-r\">Command R</a> with improved performance for multilingual retrieval-augmented generation (RAG) and tool use. More broadly, it is better at math, code and reasoning and...",
-    "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
-  },
   "cohere/command-r-plus-08-2024": {
     "id": "cohere/command-r-plus-08-2024",
     "title": "Cohere: Command R+ (08-2024) (cohere/command-r-plus-08-2024)",
     "link": "https://openrouter.ai/cohere/command-r-plus-08-2024",
     "description": "command-r-plus-08-2024 is an update of the <a href=\"/models/cohere/command-r-plus\">Command R+</a> with roughly 50% higher throughput and 25% lower latencies as compared to the previous Command R+ version, while keeping the hardware footprint...",
+    "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
+  },
+  "cohere/command-r-08-2024": {
+    "id": "cohere/command-r-08-2024",
+    "title": "Cohere: Command R (08-2024) (cohere/command-r-08-2024)",
+    "link": "https://openrouter.ai/cohere/command-r-08-2024",
+    "description": "command-r-08-2024 is an update of the <a href=\"/models/cohere/command-r\">Command R</a> with improved performance for multilingual retrieval-augmented generation (RAG) and tool use. More broadly, it is better at math, code and reasoning and...",
     "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
   },
   "sao10k/l3-lunaris-8b": {
@@ -2491,17 +2477,17 @@
     "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
     "pubDate": "Fri, 19 Jul 2024 00:00:00 GMT"
   },
-  "openai/gpt-4o-mini": {
-    "id": "openai/gpt-4o-mini",
-    "title": "OpenAI: GPT-4o-mini (openai/gpt-4o-mini)",
-    "link": "https://openrouter.ai/openai/gpt-4o-mini",
-    "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
-    "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
-  },
   "openai/gpt-4o-mini-2024-07-18": {
     "id": "openai/gpt-4o-mini-2024-07-18",
     "title": "OpenAI: GPT-4o-mini (2024-07-18) (openai/gpt-4o-mini-2024-07-18)",
     "link": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
+    "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
+    "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
+  },
+  "openai/gpt-4o-mini": {
+    "id": "openai/gpt-4o-mini",
+    "title": "OpenAI: GPT-4o-mini (openai/gpt-4o-mini)",
+    "link": "https://openrouter.ai/openai/gpt-4o-mini",
     "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
     "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
   },
@@ -2512,17 +2498,17 @@
     "description": "Gemma 2 27B by Google is an open model built from the same research and technology used to create the <a href=\"/models?q=gemini\">Gemini models</a>. Gemma models are well-suited for a variety of...",
     "pubDate": "Sat, 13 Jul 2024 00:00:00 GMT"
   },
-  "openai/gpt-4o-2024-05-13": {
-    "id": "openai/gpt-4o-2024-05-13",
-    "title": "OpenAI: GPT-4o (2024-05-13) (openai/gpt-4o-2024-05-13)",
-    "link": "https://openrouter.ai/openai/gpt-4o-2024-05-13",
-    "description": "GPT-4o (\"o\" for \"omni\") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of <a href=\"/models/openai/gpt-4-turbo\">GPT-4 Turbo</a> while being twice as...",
-    "pubDate": "Mon, 13 May 2024 00:00:00 GMT"
-  },
   "openai/gpt-4o": {
     "id": "openai/gpt-4o",
     "title": "OpenAI: GPT-4o (openai/gpt-4o)",
     "link": "https://openrouter.ai/openai/gpt-4o",
+    "description": "GPT-4o (\"o\" for \"omni\") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of <a href=\"/models/openai/gpt-4-turbo\">GPT-4 Turbo</a> while being twice as...",
+    "pubDate": "Mon, 13 May 2024 00:00:00 GMT"
+  },
+  "openai/gpt-4o-2024-05-13": {
+    "id": "openai/gpt-4o-2024-05-13",
+    "title": "OpenAI: GPT-4o (2024-05-13) (openai/gpt-4o-2024-05-13)",
+    "link": "https://openrouter.ai/openai/gpt-4o-2024-05-13",
     "description": "GPT-4o (\"o\" for \"omni\") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of <a href=\"/models/openai/gpt-4-turbo\">GPT-4 Turbo</a> while being twice as...",
     "pubDate": "Mon, 13 May 2024 00:00:00 GMT"
   },
