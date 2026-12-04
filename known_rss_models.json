@@ -1,4 +1,11 @@
 {
+  "minimax/minimax-m4-20261203": {
+    "id": "minimax/minimax-m4-20261203",
+    "title": "MiniMax: MiniMax M4 (minimax/minimax-m4)",
+    "link": "https://openrouter.ai/minimax/minimax-m4",
+    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+    "pubDate": "Thu, 03 Dec 2026 15:24:49 GMT"
+  },
   "~recursive/flint-latest": {
     "id": "~recursive/flint-latest",
     "title": "Recursive: Flint Latest (free) (~recursive/flint-latest)",
@@ -2091,13 +2098,6 @@
     "link": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
     "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
     "pubDate": "Wed, 09 Jul 2025 21:02:46 GMT"
-  },
-  "tngtech/deepseek-r1t2-chimera": {
-    "id": "tngtech/deepseek-r1t2-chimera",
-    "title": "TNG: DeepSeek R1T2 Chimera (tngtech/deepseek-r1t2-chimera)",
-    "link": "https://openrouter.ai/tngtech/deepseek-r1t2-chimera",
-    "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
-    "pubDate": "Tue, 08 Jul 2025 15:03:05 GMT"
   },
   "morph/morph-v3-large": {
     "id": "morph/morph-v3-large",
