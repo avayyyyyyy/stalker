@@ -1,4 +1,11 @@
 {
+  "deepseek/deepseek-v4.1-flash-20261214": {
+    "id": "deepseek/deepseek-v4.1-flash-20261214",
+    "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214)",
+    "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+    "pubDate": "Mon, 14 Dec 2026 12:23:00 GMT"
+  },
   "openai/gpt-6.3-astra-20261211": {
     "id": "openai/gpt-6.3-astra-20261211",
     "title": "OpenAI: GPT-6.3 Astra (openai/gpt-6.3-astra)",
@@ -869,7 +876,7 @@
   },
   "~z-ai/glm-latest": {
     "id": "~z-ai/glm-latest",
-    "title": "Z.ai: GLM Latest (~z-ai/glm-latest)",
+    "title": "Z.ai: GLM Latest (free) (~z-ai/glm-latest)",
     "link": "https://openrouter.ai/~z-ai/glm-latest",
     "description": "This model always redirects to the latest GLM model from Z.ai.",
     "pubDate": "Wed, 19 Aug 2026 14:50:53 GMT"
@@ -953,7 +960,7 @@
   },
   "meta/muse-glimmer-30b-20260810": {
     "id": "meta/muse-glimmer-30b-20260810",
-    "title": "Meta: Muse Glimmer 30B (meta/muse-glimmer-30b)",
+    "title": "Meta: Muse Glimmer 30B (batch) (meta/muse-glimmer-30b)",
     "link": "https://openrouter.ai/meta/muse-glimmer-30b",
     "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
     "pubDate": "Sun, 09 Aug 2026 19:06:34 GMT"
@@ -1198,7 +1205,7 @@
   },
   "qwen/qwen3.7-plus-20260602": {
     "id": "qwen/qwen3.7-plus-20260602",
-    "title": "Qwen: Qwen3.7 Plus (batch) (qwen/qwen3.7-plus)",
+    "title": "Qwen: Qwen3.7 Plus (qwen/qwen3.7-plus)",
     "link": "https://openrouter.ai/qwen/qwen3.7-plus",
     "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its...",
     "pubDate": "Wed, 03 Jun 2026 13:03:03 GMT"
@@ -1415,7 +1422,7 @@
   },
   "z-ai/glm-5.1-20260406": {
     "id": "z-ai/glm-5.1-20260406",
-    "title": "Z.ai: GLM 5.1 (TEE) (z-ai/glm-5.1)",
+    "title": "Z.ai: GLM 5.1 (z-ai/glm-5.1)",
     "link": "https://openrouter.ai/z-ai/glm-5.1",
     "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
     "pubDate": "Tue, 07 Apr 2026 16:07:05 GMT"
