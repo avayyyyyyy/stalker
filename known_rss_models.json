@@ -1,7 +1,35 @@
 {
+  "google/lyria-4-20261215": {
+    "id": "google/lyria-4-20261215",
+    "title": "Google: Lyria 4 (google/lyria-4)",
+    "link": "https://openrouter.ai/google/lyria-4",
+    "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+    "pubDate": "Tue, 15 Dec 2026 23:07:58 GMT"
+  },
+  "juice/juice-1-20261215": {
+    "id": "juice/juice-1-20261215",
+    "title": "MagicPath: Juice 1 (juice/juice-1)",
+    "link": "https://openrouter.ai/juice/juice-1",
+    "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+    "pubDate": "Tue, 15 Dec 2026 21:00:14 GMT"
+  },
+  "qwen/qwen3.8-flash-next-20260826": {
+    "id": "qwen/qwen3.8-flash-next-20260826",
+    "title": "Qwen: Qwen3.8 Flash Next (qwen/qwen3.8-flash-next)",
+    "link": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+    "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
+    "pubDate": "Tue, 15 Dec 2026 20:32:31 GMT"
+  },
+  "scaledown/toolcall-fast-20261215": {
+    "id": "scaledown/toolcall-fast-20261215",
+    "title": "ScaleDown: Toolcall Fast (free) (scaledown/toolcall-fast)",
+    "link": "https://openrouter.ai/scaledown/toolcall-fast",
+    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+    "pubDate": "Tue, 15 Dec 2026 17:48:18 GMT"
+  },
   "deepseek/deepseek-v4.1-flash-20261214": {
     "id": "deepseek/deepseek-v4.1-flash-20261214",
-    "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214)",
+    "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch) (deepseek/deepseek-v4.1-flash-1214)",
     "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "pubDate": "Mon, 14 Dec 2026 12:23:00 GMT"
@@ -755,13 +783,6 @@
     "description": "Fugu Max is the cost-performance model in Sakana AI's Fugu family. Rather than a single monolithic model, Fugu is a learned multi-agent orchestration system: a language model trained to route...",
     "pubDate": "Fri, 11 Sep 2026 05:32:51 GMT"
   },
-  "inclusionai/ling-3.0-flash-vl-20260910": {
-    "id": "inclusionai/ling-3.0-flash-vl-20260910",
-    "title": "inclusionAI: Ling 3.0 Flash VL (inclusionai/ling-3.0-flash-vl)",
-    "link": "https://openrouter.ai/inclusionai/ling-3.0-flash-vl",
-    "description": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual...",
-    "pubDate": "Thu, 10 Sep 2026 16:01:54 GMT"
-  },
   "deepseek/deepseek-v4.1-flash-20260910": {
     "id": "deepseek/deepseek-v4.1-flash-20260910",
     "title": "DeepSeek: DeepSeek V4.1 Flash (batch) (deepseek/deepseek-v4.1-flash)",
@@ -1422,7 +1443,7 @@
   },
   "z-ai/glm-5.1-20260406": {
     "id": "z-ai/glm-5.1-20260406",
-    "title": "Z.ai: GLM 5.1 (z-ai/glm-5.1)",
+    "title": "Z.ai: GLM 5.1 (TEE) (z-ai/glm-5.1)",
     "link": "https://openrouter.ai/z-ai/glm-5.1",
     "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
     "pubDate": "Tue, 07 Apr 2026 16:07:05 GMT"
@@ -2428,18 +2449,18 @@
     "description": "Qwen2.5 72B is the latest series of Qwen large language models. Qwen2.5 brings the following improvements upon Qwen2: - Significantly more knowledge and has greatly improved capabilities in coding and...",
     "pubDate": "Thu, 19 Sep 2024 00:00:00 GMT"
   },
-  "cohere/command-r-08-2024": {
-    "id": "cohere/command-r-08-2024",
-    "title": "Cohere: Command R (08-2024) (cohere/command-r-08-2024)",
-    "link": "https://openrouter.ai/cohere/command-r-08-2024",
-    "description": "command-r-08-2024 is an update of the <a href=\"/models/cohere/command-r\">Command R</a> with improved performance for multilingual retrieval-augmented generation (RAG) and tool use. More broadly, it is better at math, code and reasoning and...",
-    "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
-  },
   "cohere/command-r-plus-08-2024": {
     "id": "cohere/command-r-plus-08-2024",
     "title": "Cohere: Command R+ (08-2024) (cohere/command-r-plus-08-2024)",
     "link": "https://openrouter.ai/cohere/command-r-plus-08-2024",
     "description": "command-r-plus-08-2024 is an update of the <a href=\"/models/cohere/command-r-plus\">Command R+</a> with roughly 50% higher throughput and 25% lower latencies as compared to the previous Command R+ version, while keeping the hardware footprint...",
+    "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
+  },
+  "cohere/command-r-08-2024": {
+    "id": "cohere/command-r-08-2024",
+    "title": "Cohere: Command R (08-2024) (cohere/command-r-08-2024)",
+    "link": "https://openrouter.ai/cohere/command-r-08-2024",
+    "description": "command-r-08-2024 is an update of the <a href=\"/models/cohere/command-r\">Command R</a> with improved performance for multilingual retrieval-augmented generation (RAG) and tool use. More broadly, it is better at math, code and reasoning and...",
     "pubDate": "Fri, 30 Aug 2024 00:00:00 GMT"
   },
   "sao10k/l3-lunaris-8b": {
@@ -2477,17 +2498,17 @@
     "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
     "pubDate": "Fri, 19 Jul 2024 00:00:00 GMT"
   },
-  "openai/gpt-4o-mini-2024-07-18": {
-    "id": "openai/gpt-4o-mini-2024-07-18",
-    "title": "OpenAI: GPT-4o-mini (2024-07-18) (openai/gpt-4o-mini-2024-07-18)",
-    "link": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
-    "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
-    "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
-  },
   "openai/gpt-4o-mini": {
     "id": "openai/gpt-4o-mini",
     "title": "OpenAI: GPT-4o-mini (openai/gpt-4o-mini)",
     "link": "https://openrouter.ai/openai/gpt-4o-mini",
+    "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
+    "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
+  },
+  "openai/gpt-4o-mini-2024-07-18": {
+    "id": "openai/gpt-4o-mini-2024-07-18",
+    "title": "OpenAI: GPT-4o-mini (2024-07-18) (openai/gpt-4o-mini-2024-07-18)",
+    "link": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
     "description": "GPT-4o mini is OpenAI's newest model after <a href=\"/models/openai/gpt-4o\">GPT-4 Omni</a>, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
     "pubDate": "Thu, 18 Jul 2024 00:00:00 GMT"
   },
