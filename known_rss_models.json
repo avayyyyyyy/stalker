@@ -1,17 +1,38 @@
 {
+  "~google/gemini-helium-latest": {
+    "id": "~google/gemini-helium-latest",
+    "title": "Google: Gemini Helium Latest (~google/gemini-helium-latest)",
+    "link": "https://openrouter.ai/~google/gemini-helium-latest",
+    "description": "This model always redirects to the latest model in the Gemini Helium family.",
+    "pubDate": "Fri, 18 Dec 2026 16:45:38 GMT"
+  },
+  "google/gemini-helium-20261218": {
+    "id": "google/gemini-helium-20261218",
+    "title": "Google: Gemini Helium (google/gemini-helium)",
+    "link": "https://openrouter.ai/google/gemini-helium",
+    "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+    "pubDate": "Fri, 18 Dec 2026 16:45:38 GMT"
+  },
   "mistralai/mistral-5-nano-20261217": {
     "id": "mistralai/mistral-5-nano-20261217",
     "title": "Mistral: Mistral 5 Nano (mistralai/mistral-5-nano)",
     "link": "https://openrouter.ai/mistralai/mistral-5-nano",
-    "description": "Mistral 5 Nano is a compact mixture-of-experts reasoning model from Mistral AI, with 7B active parameters out of 95B total. It delivers frontier intelligence efficiently with a fraction of the...",
+    "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
     "pubDate": "Thu, 17 Dec 2026 15:51:29 GMT"
   },
   "mistralai/mistral-5-flash-20261217": {
     "id": "mistralai/mistral-5-flash-20261217",
     "title": "Mistral: Mistral 5 Flash (mistralai/mistral-5-flash)",
     "link": "https://openrouter.ai/mistralai/mistral-5-flash",
-    "description": "Mistral 5 Flash is a mixture-of-experts reasoning model from Mistral AI, with 24B active parameters out of 422B total. It has the best balance of frontier intelligence, speed, cost, and...",
+    "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
     "pubDate": "Thu, 17 Dec 2026 15:51:29 GMT"
+  },
+  "nex-agi/nex-ic-20261217": {
+    "id": "nex-agi/nex-ic-20261217",
+    "title": "Nex AGI: Nex-IC (nex-agi/nex-ic)",
+    "link": "https://openrouter.ai/nex-agi/nex-ic",
+    "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on <a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017\">DeepSeek-V4.1-Flash-1017</a> for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
+    "pubDate": "Thu, 17 Dec 2026 10:50:10 GMT"
   },
   "google/lyria-4-20261215": {
     "id": "google/lyria-4-20261215",
@@ -36,7 +57,7 @@
   },
   "deepseek/deepseek-v4.1-flash-20261214": {
     "id": "deepseek/deepseek-v4.1-flash-20261214",
-    "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch) (deepseek/deepseek-v4.1-flash-1214)",
+    "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) (deepseek/deepseek-v4.1-flash-1214)",
     "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "pubDate": "Mon, 14 Dec 2026 12:23:00 GMT"
@@ -99,7 +120,7 @@
   },
   "amazon/ergo-1.0-20261201": {
     "id": "amazon/ergo-1.0-20261201",
-    "title": "Amazon Ergo (amazon/ergo-1.0)",
+    "title": "Amazon Ergo (TEE) (amazon/ergo-1.0)",
     "link": "https://openrouter.ai/amazon/ergo-1.0",
     "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
     "pubDate": "Tue, 01 Dec 2026 17:50:13 GMT"
@@ -110,13 +131,6 @@
     "link": "https://openrouter.ai/scaledown/toolcall",
     "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
     "pubDate": "Tue, 01 Dec 2026 14:04:25 GMT"
-  },
-  "~google/gemini-hydrogen-latest": {
-    "id": "~google/gemini-hydrogen-latest",
-    "title": "Google: Gemini Hydrogen Latest (~google/gemini-hydrogen-latest)",
-    "link": "https://openrouter.ai/~google/gemini-hydrogen-latest",
-    "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-    "pubDate": "Mon, 30 Nov 2026 22:02:37 GMT"
   },
   "~google/gemini-carbon-latest": {
     "id": "~google/gemini-carbon-latest",
@@ -183,7 +197,7 @@
   },
   "thinkingmachines/inkling-2-mini-20261120": {
     "id": "thinkingmachines/inkling-2-mini-20261120",
-    "title": "Thinking Machines: Inkling 2 Mini (thinkingmachines/inkling-2-mini)",
+    "title": "Thinking Machines: Inkling 2 Mini (TEE) (thinkingmachines/inkling-2-mini)",
     "link": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
     "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
     "pubDate": "Sat, 21 Nov 2026 02:19:45 GMT"
@@ -818,13 +832,6 @@
     "description": "Qwen3.8 Max 0902 is an updated snapshot of Qwen3.8 Max from Alibaba's Qwen team. It is a 2.4-trillion-parameter mixture-of-experts model that accepts text, image, and video input and returns text,...",
     "pubDate": "Thu, 03 Sep 2026 21:08:24 GMT"
   },
-  "meta/muse-spark-1.3-contributor-20260902": {
-    "id": "meta/muse-spark-1.3-contributor-20260902",
-    "title": "Meta: Muse Spark 1.3 Contributor (meta/muse-spark-1.3-contributor)",
-    "link": "https://openrouter.ai/meta/muse-spark-1.3-contributor",
-    "description": "Muse Spark 1.3 Contributor is the cost-efficient contributor tier of Meta’s multimodal reasoning model for experimentation, learning, and early-stage agentic, multi-agent, and coding workflows. It is designed to track information...",
-    "pubDate": "Wed, 02 Sep 2026 20:38:39 GMT"
-  },
   "meta/muse-spark-1.3-20260902": {
     "id": "meta/muse-spark-1.3-20260902",
     "title": "Meta: Muse Spark 1.3 (meta/muse-spark-1.3)",
@@ -873,13 +880,6 @@
     "link": "https://openrouter.ai/z-ai/glm-5.3-flash",
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "pubDate": "Wed, 26 Aug 2026 13:59:01 GMT"
-  },
-  "meta/muse-spark-1.2-contributor-20260805": {
-    "id": "meta/muse-spark-1.2-contributor-20260805",
-    "title": "Meta: Muse Spark 1.2 Contributor (meta/muse-spark-1.2-contributor)",
-    "link": "https://openrouter.ai/meta/muse-spark-1.2-contributor",
-    "description": "Muse Spark 1.2 contributor tier is a reasoning model from Meta designed for developers who want to start building at an even lower cost. It’s meaningfully cheaper than Muse Spark...",
-    "pubDate": "Fri, 21 Aug 2026 18:21:16 GMT"
   },
   "deepseek/deepseek-v4-flash-vision-exp-20260821": {
     "id": "deepseek/deepseek-v4-flash-vision-exp-20260821",
@@ -988,7 +988,7 @@
   },
   "meta/muse-glimmer-30b-20260810": {
     "id": "meta/muse-glimmer-30b-20260810",
-    "title": "Meta: Muse Glimmer 30B (batch) (meta/muse-glimmer-30b)",
+    "title": "Meta: Muse Glimmer 30B (meta/muse-glimmer-30b)",
     "link": "https://openrouter.ai/meta/muse-glimmer-30b",
     "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
     "pubDate": "Sun, 09 Aug 2026 19:06:34 GMT"
@@ -1380,7 +1380,7 @@
   },
   "qwen/qwen3.6-27b-20260422": {
     "id": "qwen/qwen3.6-27b-20260422",
-    "title": "Qwen: Qwen3.6 27B (qwen/qwen3.6-27b)",
+    "title": "Qwen: Qwen3.6 27B (TEE) (qwen/qwen3.6-27b)",
     "link": "https://openrouter.ai/qwen/qwen3.6-27b",
     "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
     "pubDate": "Mon, 27 Apr 2026 01:57:44 GMT"
@@ -1457,14 +1457,14 @@
   },
   "google/gemma-4-26b-a4b-it-20260403": {
     "id": "google/gemma-4-26b-a4b-it-20260403",
-    "title": "Google: Gemma 4 26B A4B  (google/gemma-4-26b-a4b-it)",
+    "title": "Google: Gemma 4 26B A4B  (TEE) (google/gemma-4-26b-a4b-it)",
     "link": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "pubDate": "Fri, 03 Apr 2026 14:53:09 GMT"
   },
   "google/gemma-4-31b-it-20260402": {
     "id": "google/gemma-4-31b-it-20260402",
-    "title": "Google: Gemma 4 31B (google/gemma-4-31b-it)",
+    "title": "Google: Gemma 4 31B (TEE) (google/gemma-4-31b-it)",
     "link": "https://openrouter.ai/google/gemma-4-31b-it",
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
     "pubDate": "Thu, 02 Apr 2026 16:48:06 GMT"
@@ -1618,7 +1618,7 @@
   },
   "qwen/qwen3.5-27b-20260224": {
     "id": "qwen/qwen3.5-27b-20260224",
-    "title": "Qwen: Qwen3.5-27B (qwen/qwen3.5-27b)",
+    "title": "Qwen: Qwen3.5-27B (TEE) (qwen/qwen3.5-27b)",
     "link": "https://openrouter.ai/qwen/qwen3.5-27b",
     "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
     "pubDate": "Wed, 25 Feb 2026 21:10:10 GMT"
@@ -2484,18 +2484,18 @@
     "description": "The 2024-08-06 version of GPT-4o offers improved performance in structured outputs, with the ability to supply a JSON schema in the respone_format. Read more <a href=\"https://openai.com/index/introducing-structured-outputs-in-the-api/\">here</a>. GPT-4o (\"o\" for \"omni\") is...",
     "pubDate": "Tue, 06 Aug 2024 00:00:00 GMT"
   },
-  "meta-llama/llama-3.1-70b-instruct": {
-    "id": "meta-llama/llama-3.1-70b-instruct",
-    "title": "Meta: Llama 3.1 70B Instruct (meta-llama/llama-3.1-70b-instruct)",
-    "link": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct",
-    "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 70B instruct-tuned version is optimized for high quality dialogue usecases. It has demonstrated strong...",
-    "pubDate": "Tue, 23 Jul 2024 00:00:00 GMT"
-  },
   "meta-llama/llama-3.1-8b-instruct": {
     "id": "meta-llama/llama-3.1-8b-instruct",
     "title": "Meta: Llama 3.1 8B Instruct (meta-llama/llama-3.1-8b-instruct)",
     "link": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
     "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
+    "pubDate": "Tue, 23 Jul 2024 00:00:00 GMT"
+  },
+  "meta-llama/llama-3.1-70b-instruct": {
+    "id": "meta-llama/llama-3.1-70b-instruct",
+    "title": "Meta: Llama 3.1 70B Instruct (meta-llama/llama-3.1-70b-instruct)",
+    "link": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct",
+    "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 70B instruct-tuned version is optimized for high quality dialogue usecases. It has demonstrated strong...",
     "pubDate": "Tue, 23 Jul 2024 00:00:00 GMT"
   },
   "mistralai/mistral-nemo": {
@@ -2526,17 +2526,17 @@
     "description": "Gemma 2 27B by Google is an open model built from the same research and technology used to create the <a href=\"/models?q=gemini\">Gemini models</a>. Gemma models are well-suited for a variety of...",
     "pubDate": "Sat, 13 Jul 2024 00:00:00 GMT"
   },
-  "openai/gpt-4o": {
-    "id": "openai/gpt-4o",
-    "title": "OpenAI: GPT-4o (openai/gpt-4o)",
-    "link": "https://openrouter.ai/openai/gpt-4o",
-    "description": "GPT-4o (\"o\" for \"omni\") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of <a href=\"/models/openai/gpt-4-turbo\">GPT-4 Turbo</a> while being twice as...",
-    "pubDate": "Mon, 13 May 2024 00:00:00 GMT"
-  },
   "openai/gpt-4o-2024-05-13": {
     "id": "openai/gpt-4o-2024-05-13",
     "title": "OpenAI: GPT-4o (2024-05-13) (openai/gpt-4o-2024-05-13)",
     "link": "https://openrouter.ai/openai/gpt-4o-2024-05-13",
+    "description": "GPT-4o (\"o\" for \"omni\") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of <a href=\"/models/openai/gpt-4-turbo\">GPT-4 Turbo</a> while being twice as...",
+    "pubDate": "Mon, 13 May 2024 00:00:00 GMT"
+  },
+  "openai/gpt-4o": {
+    "id": "openai/gpt-4o",
+    "title": "OpenAI: GPT-4o (openai/gpt-4o)",
+    "link": "https://openrouter.ai/openai/gpt-4o",
     "description": "GPT-4o (\"o\" for \"omni\") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of <a href=\"/models/openai/gpt-4-turbo\">GPT-4 Turbo</a> while being twice as...",
     "pubDate": "Mon, 13 May 2024 00:00:00 GMT"
   },
