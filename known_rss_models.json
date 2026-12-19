@@ -1,4 +1,18 @@
 {
+  "prime-intellect/intellect-4-20261218": {
+    "id": "prime-intellect/intellect-4-20261218",
+    "title": "Prime Intellect: INTELLECT-4 (prime-intellect/intellect-4)",
+    "link": "https://openrouter.ai/prime-intellect/intellect-4",
+    "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+    "pubDate": "Sat, 19 Dec 2026 02:07:52 GMT"
+  },
+  "meta/muse-glimmer-1.5-20261218": {
+    "id": "meta/muse-glimmer-1.5-20261218",
+    "title": "Meta: Muse Glimmer 1.5 (meta/muse-glimmer-1.5)",
+    "link": "https://openrouter.ai/meta/muse-glimmer-1.5",
+    "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+    "pubDate": "Fri, 18 Dec 2026 21:52:37 GMT"
+  },
   "~google/gemini-helium-latest": {
     "id": "~google/gemini-helium-latest",
     "title": "Google: Gemini Helium Latest (~google/gemini-helium-latest)",
@@ -85,7 +99,7 @@
   },
   "qwen/qwen4-35b-a3b-20261203": {
     "id": "qwen/qwen4-35b-a3b-20261203",
-    "title": "Qwen: Qwen4 35B A3B (TEE) (qwen/qwen4-35b-a3b)",
+    "title": "Qwen: Qwen4 35B A3B (batch) (qwen/qwen4-35b-a3b)",
     "link": "https://openrouter.ai/qwen/qwen4-35b-a3b",
     "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
     "pubDate": "Fri, 04 Dec 2026 02:21:08 GMT"
@@ -1338,7 +1352,7 @@
   },
   "~moonshotai/kimi-latest": {
     "id": "~moonshotai/kimi-latest",
-    "title": "MoonshotAI: Kimi Latest (~moonshotai/kimi-latest)",
+    "title": "MoonshotAI: Kimi Latest (TEE) (~moonshotai/kimi-latest)",
     "link": "https://openrouter.ai/~moonshotai/kimi-latest",
     "description": "This model always redirects to the latest model in the Kimi family.",
     "pubDate": "Mon, 27 Apr 2026 19:33:48 GMT"
@@ -1457,14 +1471,14 @@
   },
   "google/gemma-4-26b-a4b-it-20260403": {
     "id": "google/gemma-4-26b-a4b-it-20260403",
-    "title": "Google: Gemma 4 26B A4B  (TEE) (google/gemma-4-26b-a4b-it)",
+    "title": "Google: Gemma 4 26B A4B  (google/gemma-4-26b-a4b-it)",
     "link": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "pubDate": "Fri, 03 Apr 2026 14:53:09 GMT"
   },
   "google/gemma-4-31b-it-20260402": {
     "id": "google/gemma-4-31b-it-20260402",
-    "title": "Google: Gemma 4 31B (TEE) (google/gemma-4-31b-it)",
+    "title": "Google: Gemma 4 31B (google/gemma-4-31b-it)",
     "link": "https://openrouter.ai/google/gemma-4-31b-it",
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
     "pubDate": "Thu, 02 Apr 2026 16:48:06 GMT"
@@ -1545,13 +1559,6 @@
     "link": "https://openrouter.ai/mistralai/mistral-small-2603",
     "description": "Mistral Small 4 is the next major release in the Mistral Small family, unifying the capabilities of several flagship Mistral models into a single system. It combines strong reasoning from...",
     "pubDate": "Mon, 16 Mar 2026 21:14:45 GMT"
-  },
-  "z-ai/glm-5-turbo-20260315": {
-    "id": "z-ai/glm-5-turbo-20260315",
-    "title": "Z.ai: GLM 5 Turbo (z-ai/glm-5-turbo)",
-    "link": "https://openrouter.ai/z-ai/glm-5-turbo",
-    "description": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...",
-    "pubDate": "Sun, 15 Mar 2026 14:06:13 GMT"
   },
   "nvidia/nemotron-3-super-120b-a12b-20230311": {
     "id": "nvidia/nemotron-3-super-120b-a12b-20230311",
@@ -2036,13 +2043,6 @@
     "description": "DeepSeek-V3.1 is a large hybrid reasoning model (671B parameters, 37B active) that supports both thinking and non-thinking modes via prompt templates. It extends the DeepSeek-V3 base with a two-phase long-context...",
     "pubDate": "Thu, 21 Aug 2025 12:33:48 GMT"
   },
-  "z-ai/glm-4.5v": {
-    "id": "z-ai/glm-4.5v",
-    "title": "Z.ai: GLM 4.5V (z-ai/glm-4.5v)",
-    "link": "https://openrouter.ai/z-ai/glm-4.5v",
-    "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
-    "pubDate": "Mon, 11 Aug 2025 14:24:48 GMT"
-  },
   "openai/gpt-5-2025-08-07": {
     "id": "openai/gpt-5-2025-08-07",
     "title": "OpenAI: GPT-5 (openai/gpt-5)",
@@ -2105,13 +2105,6 @@
     "link": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
     "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
     "pubDate": "Tue, 29 Jul 2025 16:36:05 GMT"
-  },
-  "z-ai/glm-4.5": {
-    "id": "z-ai/glm-4.5",
-    "title": "Z.ai: GLM 4.5 (z-ai/glm-4.5)",
-    "link": "https://openrouter.ai/z-ai/glm-4.5",
-    "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
-    "pubDate": "Fri, 25 Jul 2025 19:22:27 GMT"
   },
   "z-ai/glm-4.5-air": {
     "id": "z-ai/glm-4.5-air",
