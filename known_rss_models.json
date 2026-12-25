@@ -1,4 +1,11 @@
 {
+  "moonshotai/kimi-k3.2-flash-20261221": {
+    "id": "moonshotai/kimi-k3.2-flash-20261221",
+    "title": "MoonshotAI: Kimi K3.2 Flash (moonshotai/kimi-k3.2-flash)",
+    "link": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+    "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+    "pubDate": "Fri, 25 Dec 2026 13:57:46 GMT"
+  },
   "tencent/hy4.1-flash-20261224": {
     "id": "tencent/hy4.1-flash-20261224",
     "title": "Tencent: Hy4.1 flash (tencent/hy4.1-flash)",
@@ -855,7 +862,7 @@
   },
   "deepseek/deepseek-v4.1-flash-20260910": {
     "id": "deepseek/deepseek-v4.1-flash-20260910",
-    "title": "DeepSeek: DeepSeek V4.1 Flash (batch) (deepseek/deepseek-v4.1-flash)",
+    "title": "DeepSeek: DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash)",
     "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "pubDate": "Thu, 10 Sep 2026 06:21:25 GMT"
@@ -1065,7 +1072,7 @@
   },
   "thinkingmachines/inkling-small-20260730": {
     "id": "thinkingmachines/inkling-small-20260730",
-    "title": "Thinking Machines: Inkling Small (thinkingmachines/inkling-small)",
+    "title": "Thinking Machines: Inkling Small (batch) (thinkingmachines/inkling-small)",
     "link": "https://openrouter.ai/thinkingmachines/inkling-small",
     "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
     "pubDate": "Thu, 30 Jul 2026 20:25:17 GMT"
@@ -1114,7 +1121,7 @@
   },
   "moonshotai/kimi-k3-20260715": {
     "id": "moonshotai/kimi-k3-20260715",
-    "title": "MoonshotAI: Kimi K3 (batch) (moonshotai/kimi-k3)",
+    "title": "MoonshotAI: Kimi K3 (TEE) (moonshotai/kimi-k3)",
     "link": "https://openrouter.ai/moonshotai/kimi-k3",
     "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
     "pubDate": "Thu, 16 Jul 2026 15:30:58 GMT"
@@ -1506,7 +1513,7 @@
   },
   "google/gemma-4-31b-it-20260402": {
     "id": "google/gemma-4-31b-it-20260402",
-    "title": "Google: Gemma 4 31B (google/gemma-4-31b-it)",
+    "title": "Google: Gemma 4 31B (TEE) (google/gemma-4-31b-it)",
     "link": "https://openrouter.ai/google/gemma-4-31b-it",
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
     "pubDate": "Thu, 02 Apr 2026 16:48:06 GMT"
