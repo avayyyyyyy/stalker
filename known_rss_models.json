@@ -1,4 +1,11 @@
 {
+  "river/river-1-base-20261231": {
+    "id": "river/river-1-base-20261231",
+    "title": "River: River-1 Base (river/river-1-base)",
+    "link": "https://openrouter.ai/river/river-1-base",
+    "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+    "pubDate": "Fri, 01 Jan 2027 13:53:18 GMT"
+  },
   "moonshotai/kimi-k3.2-flash-20261221": {
     "id": "moonshotai/kimi-k3.2-flash-20261221",
     "title": "MoonshotAI: Kimi K3.2 Flash (moonshotai/kimi-k3.2-flash)",
@@ -8,7 +15,7 @@
   },
   "tencent/hy4.1-flash-20261224": {
     "id": "tencent/hy4.1-flash-20261224",
-    "title": "Tencent: Hy4.1 flash (tencent/hy4.1-flash)",
+    "title": "Tencent: Hy4.1 flash (TEE) (tencent/hy4.1-flash)",
     "link": "https://openrouter.ai/tencent/hy4.1-flash",
     "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship <a href=\"https://openrouter.ai/tencent/hy4\">Hy4</a>. It accepts text and image input, has a 1M-token...",
     "pubDate": "Thu, 24 Dec 2026 04:01:42 GMT"
@@ -50,7 +57,7 @@
   },
   "meta/muse-glimmer-1.5-20261218": {
     "id": "meta/muse-glimmer-1.5-20261218",
-    "title": "Meta: Muse Glimmer 1.5 (meta/muse-glimmer-1.5)",
+    "title": "Meta: Muse Glimmer 1.5 (TEE) (meta/muse-glimmer-1.5)",
     "link": "https://openrouter.ai/meta/muse-glimmer-1.5",
     "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
     "pubDate": "Fri, 18 Dec 2026 21:52:37 GMT"
@@ -169,14 +176,14 @@
   },
   "z-ai/glm-5.4-20261202": {
     "id": "z-ai/glm-5.4-20261202",
-    "title": "Z.ai: GLM 5.4 (z-ai/glm-5.4)",
+    "title": "Z.ai: GLM 5.4 (TEE) (z-ai/glm-5.4)",
     "link": "https://openrouter.ai/z-ai/glm-5.4",
     "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
     "pubDate": "Wed, 02 Dec 2026 04:47:16 GMT"
   },
   "amazon/ergo-1.0-20261201": {
     "id": "amazon/ergo-1.0-20261201",
-    "title": "Amazon Ergo (amazon/ergo-1.0)",
+    "title": "Amazon Ergo (TEE) (amazon/ergo-1.0)",
     "link": "https://openrouter.ai/amazon/ergo-1.0",
     "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
     "pubDate": "Tue, 01 Dec 2026 17:50:13 GMT"
@@ -960,7 +967,7 @@
   },
   "~z-ai/glm-latest": {
     "id": "~z-ai/glm-latest",
-    "title": "Z.ai: GLM Latest (TEE) (~z-ai/glm-latest)",
+    "title": "Z.ai: GLM Latest (free) (~z-ai/glm-latest)",
     "link": "https://openrouter.ai/~z-ai/glm-latest",
     "description": "This model always redirects to the latest GLM model from Z.ai.",
     "pubDate": "Wed, 19 Aug 2026 14:50:53 GMT"
@@ -1121,7 +1128,7 @@
   },
   "moonshotai/kimi-k3-20260715": {
     "id": "moonshotai/kimi-k3-20260715",
-    "title": "MoonshotAI: Kimi K3 (TEE) (moonshotai/kimi-k3)",
+    "title": "MoonshotAI: Kimi K3 (batch) (moonshotai/kimi-k3)",
     "link": "https://openrouter.ai/moonshotai/kimi-k3",
     "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
     "pubDate": "Thu, 16 Jul 2026 15:30:58 GMT"
@@ -1387,7 +1394,7 @@
   },
   "~moonshotai/kimi-latest": {
     "id": "~moonshotai/kimi-latest",
-    "title": "MoonshotAI: Kimi Latest (TEE) (~moonshotai/kimi-latest)",
+    "title": "MoonshotAI: Kimi Latest (~moonshotai/kimi-latest)",
     "link": "https://openrouter.ai/~moonshotai/kimi-latest",
     "description": "This model always redirects to the latest model in the Kimi family.",
     "pubDate": "Mon, 27 Apr 2026 19:33:48 GMT"
@@ -1630,26 +1637,12 @@
     "description": "GPT-5.4 is OpenAI’s latest frontier model, unifying the Codex and GPT lines into a single system. It features a 1M+ token context window (922K input, 128K output) with support for...",
     "pubDate": "Thu, 05 Mar 2026 18:12:32 GMT"
   },
-  "google/gemini-3.1-flash-lite-preview-20260303": {
-    "id": "google/gemini-3.1-flash-lite-preview-20260303",
-    "title": "Google: Gemini 3.1 Flash Lite Preview (google/gemini-3.1-flash-lite-preview)",
-    "link": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview",
-    "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
-    "pubDate": "Tue, 03 Mar 2026 04:37:53 GMT"
-  },
   "bytedance-seed/seed-2.0-mini-20260224": {
     "id": "bytedance-seed/seed-2.0-mini-20260224",
     "title": "ByteDance Seed: Seed-2.0-Mini (bytedance-seed/seed-2.0-mini)",
     "link": "https://openrouter.ai/bytedance-seed/seed-2.0-mini",
     "description": "Seed-2.0-mini targets latency-sensitive, high-concurrency, and cost-sensitive scenarios, emphasizing fast response and flexible inference deployment. It delivers performance comparable to ByteDance-Seed-1.6, supports 256k context, four reasoning effort modes (minimal/low/medium/high), multimodal understanding,...",
     "pubDate": "Thu, 26 Feb 2026 18:38:27 GMT"
-  },
-  "google/gemini-3.1-flash-image-preview-20260226": {
-    "id": "google/gemini-3.1-flash-image-preview-20260226",
-    "title": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview) (google/gemini-3.1-flash-image-preview)",
-    "link": "https://openrouter.ai/google/gemini-3.1-flash-image-preview",
-    "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines...",
-    "pubDate": "Thu, 26 Feb 2026 15:25:58 GMT"
   },
   "qwen/qwen3.5-35b-a3b-20260224": {
     "id": "qwen/qwen3.5-35b-a3b-20260224",
@@ -1905,7 +1898,7 @@
   },
   "deepseek/deepseek-v3.2-20251201": {
     "id": "deepseek/deepseek-v3.2-20251201",
-    "title": "DeepSeek: DeepSeek V3.2 (deepseek/deepseek-v3.2)",
+    "title": "DeepSeek: DeepSeek V3.2 (TEE) (deepseek/deepseek-v3.2)",
     "link": "https://openrouter.ai/deepseek/deepseek-v3.2",
     "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
     "pubDate": "Mon, 01 Dec 2025 13:10:42 GMT"
@@ -1916,13 +1909,6 @@
     "link": "https://openrouter.ai/anthropic/claude-opus-4.5",
     "description": "Claude Opus 4.5 is Anthropic’s frontier reasoning model optimized for complex software engineering, agentic workflows, and long-horizon computer use. It offers strong multimodal capabilities, competitive performance across real-world coding and...",
     "pubDate": "Mon, 24 Nov 2025 18:56:20 GMT"
-  },
-  "google/gemini-3-pro-image-preview-20251120": {
-    "id": "google/gemini-3-pro-image-preview-20251120",
-    "title": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview) (google/gemini-3-pro-image-preview)",
-    "link": "https://openrouter.ai/google/gemini-3-pro-image-preview",
-    "description": "Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and...",
-    "pubDate": "Thu, 20 Nov 2025 15:49:57 GMT"
   },
   "openai/gpt-5.1-20251113": {
     "id": "openai/gpt-5.1-20251113",
@@ -1989,7 +1975,7 @@
   },
   "qwen/qwen3-vl-30b-a3b-instruct": {
     "id": "qwen/qwen3-vl-30b-a3b-instruct",
-    "title": "Qwen: Qwen3 VL 30B A3B Instruct (qwen/qwen3-vl-30b-a3b-instruct)",
+    "title": "Qwen: Qwen3 VL 30B A3B Instruct (TEE) (qwen/qwen3-vl-30b-a3b-instruct)",
     "link": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct",
     "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
     "pubDate": "Mon, 06 Oct 2025 23:47:56 GMT"
@@ -2087,7 +2073,7 @@
   },
   "openai/gpt-oss-120b": {
     "id": "openai/gpt-oss-120b",
-    "title": "OpenAI: gpt-oss-120b (openai/gpt-oss-120b)",
+    "title": "OpenAI: gpt-oss-120b (TEE) (openai/gpt-oss-120b)",
     "link": "https://openrouter.ai/openai/gpt-oss-120b",
     "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
     "pubDate": "Tue, 05 Aug 2025 17:17:11 GMT"
@@ -2105,13 +2091,6 @@
     "link": "https://openrouter.ai/anthropic/claude-opus-4.1",
     "description": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains...",
     "pubDate": "Tue, 05 Aug 2025 16:33:11 GMT"
-  },
-  "mistralai/codestral-2508": {
-    "id": "mistralai/codestral-2508",
-    "title": "Mistral: Codestral 2508 (mistralai/codestral-2508)",
-    "link": "https://openrouter.ai/mistralai/codestral-2508",
-    "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n<a href=\"https://mistral.ai/news/codestral-25-08\">Blog Post</a>",
-    "pubDate": "Fri, 01 Aug 2025 20:20:30 GMT"
   },
   "qwen/qwen3-coder-30b-a3b-instruct": {
     "id": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -2196,13 +2175,6 @@
     "link": "https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct",
     "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
     "pubDate": "Fri, 20 Jun 2025 18:10:16 GMT"
-  },
-  "google/gemini-2.5-pro-preview-06-05": {
-    "id": "google/gemini-2.5-pro-preview-06-05",
-    "title": "Google: Gemini 2.5 Pro Preview 06-05 (google/gemini-2.5-pro-preview)",
-    "link": "https://openrouter.ai/google/gemini-2.5-pro-preview",
-    "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-    "pubDate": "Thu, 05 Jun 2025 15:27:37 GMT"
   },
   "deepseek/deepseek-r1-0528": {
     "id": "deepseek/deepseek-r1-0528",
@@ -2386,13 +2358,6 @@
     "description": "Sonar is lightweight, affordable, fast, and simple to use — now featuring citations and the ability to customize sources. It is designed for companies seeking to integrate lightweight question-and-answer features...",
     "pubDate": "Mon, 27 Jan 2025 21:36:48 GMT"
   },
-  "microsoft/phi-4": {
-    "id": "microsoft/phi-4",
-    "title": "Microsoft: Phi 4 (microsoft/phi-4)",
-    "link": "https://openrouter.ai/microsoft/phi-4",
-    "description": "<a href=\"/microsoft\">Microsoft Research</a> Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-    "pubDate": "Fri, 10 Jan 2025 06:17:52 GMT"
-  },
   "deepseek/deepseek-chat-v3": {
     "id": "deepseek/deepseek-chat-v3",
     "title": "DeepSeek: DeepSeek V3 (deepseek/deepseek-chat)",
@@ -2514,7 +2479,7 @@
   },
   "mistralai/mistral-nemo": {
     "id": "mistralai/mistral-nemo",
-    "title": "Mistral: Mistral Nemo (mistralai/mistral-nemo)",
+    "title": "Mistral: Mistral Nemo (TEE) (mistralai/mistral-nemo)",
     "link": "https://openrouter.ai/mistralai/mistral-nemo",
     "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
     "pubDate": "Fri, 19 Jul 2024 00:00:00 GMT"
