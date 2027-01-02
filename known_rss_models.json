@@ -699,6 +699,13 @@
     "description": "Aion 3.5 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It uses a collaborative generation process in which multiple specialized models each...",
     "pubDate": "Wed, 23 Sep 2026 13:42:41 GMT"
   },
+  "upstage/solar-mini4-20260922": {
+    "id": "upstage/solar-mini4-20260922",
+    "title": "Upstage: Solar Mini 4 (upstage/solar-mini4)",
+    "link": "https://openrouter.ai/upstage/solar-mini4",
+    "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
+    "pubDate": "Wed, 23 Sep 2026 10:45:58 GMT"
+  },
   "cohere/command-a-plus-05-2026": {
     "id": "cohere/command-a-plus-05-2026",
     "title": "Cohere: Command A+ (cohere/command-a-plus)",
